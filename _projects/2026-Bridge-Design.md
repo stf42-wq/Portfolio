@@ -6,11 +6,10 @@ technologies:
   - Mathematics
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/image1.png
-image: /assets/images/image2.png
+image2: /assets/images/image2.png
 
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+image: /assets/images/image1.png
 
 Please Hold, I am having trouble uploading it.
