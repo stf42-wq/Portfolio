@@ -9,6 +9,5 @@ image: /assets/images/image1.png
 
 ---
 ![Image 1]({{ "assets/images/image1.png" | relative_url }}){: .inline-image-l}
+![Image 2]({{ "assets/images/image2.png" | relative_url }}){: .inline-image-l}
 
-
-Please Hold, I am having trouble uploading it.
