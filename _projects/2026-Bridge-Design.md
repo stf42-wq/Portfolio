@@ -8,7 +8,7 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/image1.png
 
 ---
+![Image 1]({{ "assets/images/image1.png" | relative_url }}){: .inline-image-l}
 
-<img /assets/images/image1.png>
 
 Please Hold, I am having trouble uploading it.
